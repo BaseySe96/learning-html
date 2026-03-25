@@ -1,0 +1,19 @@
+#myfirstheading {
+    background-color: aqua;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#myfirstparagraph {
+    background-color: blanchedalmond;
+    font-style: italic;
+}
+#mysecondheading {
+    color: aquamarine;
+    font-size: large;
+}
+#myfirstbutton {
+    background-color: blueviolet;
+}
+#mysecondbutton {
+    background-color: blueviolet;
+}
+
